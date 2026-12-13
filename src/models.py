@@ -1,7 +1,7 @@
 from dataclasses import dataclass, asdict
 
 @dataclass()
-calss Alert:
+class Alert:
     timestamp: float
     severity: str
     attack_type: str
